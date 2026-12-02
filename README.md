@@ -1,4 +1,4 @@
-### Hi, I'm Morgan Cooper 👋
+### Hi 👋
 
 **Senior Full-Stack Software Engineer & Architect (10+ yrs)** based in New York, NY. I design and build multi-tenant B2B platforms, enterprise web applications, relational data models, and high-throughput cloud systems.
 
