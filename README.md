@@ -2,8 +2,6 @@
 
 **Senior Full-Stack Software Engineer & Architect (10+ yrs)** based in New York, NY. I design and build multi-tenant B2B platforms, enterprise web applications, relational data models, and high-throughput cloud systems.
 
-*Note: My primary production work is in private repositories—the green graph below reflects daily active development on my current platform.*
-
 ---
 
 ### What I'm Building Right Now
